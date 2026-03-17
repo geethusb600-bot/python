@@ -1,0 +1,13 @@
+#multiplication table
+a=int(input("enter number : "))
+print(f"1 x {a} = ",1 * a)
+print(f"2 x {a} =",2 * a)
+print(f"3 x {a} =",3 * a)
+print(f"4 x {a} =",4 * a)
+print(f"5 x {a} =",5 * a)
+print(f"6 x {a} =",6 * a)
+print(f"7 x {a} =",7 * a)
+print(f"8 x {a} =",8 * a)
+print(f"9 x {a} =",9 * a)
+print(f"10 x {a} =",10 * a)
+print(f"11 x {a} = {11 * a}")
